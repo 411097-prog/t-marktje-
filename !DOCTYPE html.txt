@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>'t Marktje - Broodjeszaak Hulst</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f5f0;
+            color: #333;
+        }
+
+        header {
+            background-color: #8B4513;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #654321;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #8B4513;
+        }
+
+        .kaart {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .broodje {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1 1 250px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #654321;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 5px solid #ffc107;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>'t Marktje</h1>
+    <p>Ambachtelijke broodjes in het hart van Hulst</p>
+</header>
+
+<nav>
+    <a href="#over">Over ons</a>
+    <a href="#menu">Menu</a>
+    <a href="#locatie">Locatie</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="over">
+    <h2>Over ons</h2>
+    <p>
+        Welkom bij <strong>'t Marktje</strong>, dé broodjeszaak in Hulst waar iedereen welkom is.
+        Wij serveren heerlijke belegde broodjes voor de lunch, zowel om mee te nemen als om gezellig
+        bij ons te eten.
+    </p>
+
+    <div class="highlight">
+        <p>
+            Onze zaak is uniek doordat wij, Job de Deckere en Tiziano Faas, zelf de eigenaren zijn en
+            onze persoonlijke, authentieke draai geven aan elk broodje.
+        </p>
+    </div>
+
+    <p>
+        Wij werken zonder extra personeel en doen alles zelf, zodat we kwaliteit en sfeer kunnen garanderen.
+    </p>
+</section>
+
+<section id="menu">
+    <h2>Menu</h2>
+    <div class="kaart">
+        <div class="broodje">
+            <h3>Broodje Gezond</h3>
+            <p>Verse groenten, kaas en ham</p>
+        </div>
+
+        <div class="broodje">
+            <h3>Broodje Kip</h3>
+            <p>Gegrilde kip met saus naar keuze</p>
+        </div>
+
+        <div class="broodje">
+            <h3>Broodje Speciaal</h3>
+            <p>Onze eigen unieke creatie van de dag</p>
+        </div>
+
+        <div class="broodje">
+            <h3>Vegetarisch</h3>
+            <p>Heerlijke vegetarische opties beschikbaar</p>
+        </div>
+    </div>
+</section>
+
+<section id="locatie">
+    <h2>Locatie</h2>
+    <p>
+        📍 Gentsestraat 2, Hulst
+    </p>
+    <p>
+        Onze zaak ligt midden in de binnenstad, vlakbij de markt en omringd door winkels en cafés.
+        Dit zorgt voor veel gezelligheid en een constante stroom van bezoekers.
+    </p>
+    <p>
+        Naast ons zit een winkel en aan de andere kant een Domino’s – een perfecte plek voor lunch!
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Heb je vragen of wil je bestellen?</p>
+    <p>📞 Telefoon: 06-12345678</p>
+    <p>📧 Email: info@tmarktje.nl</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 't Marktje - Hulst</p>
+</footer>
+
+</body>
+</html>
